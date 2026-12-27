@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Demo build: keep bytes as is, big files through LFS
+"not me-ow demo build/**" -text
+*.resS filter=lfs diff=lfs merge=lfs -text
