@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0d3f320e035e844f9aa6a90df8a855c, type: 3}
+  m_Name: HouseKit
+  m_EditorClassIdentifier: Assembly-CSharp::SixtyFun.Cats.HouseKit
+  things:
+  - {fileID: 919132149155446097, guid: 18ffc28d631194e4a95abe23249cd85a, type: 3}
+  - {fileID: 919132149155446097, guid: bb09119f45e1f75428c182c43fe4005e, type: 3}
+  - {fileID: 919132149155446097, guid: a18cfa85fb2c8f044971c4aaa1b21e39, type: 3}
+  - {fileID: 919132149155446097, guid: dddb009444aeffc4889ea8ed242fc2d9, type: 3}
+  - {fileID: 919132149155446097, guid: a3399c35193e49243a1cd94b22945b25, type: 3}
+  toon: {fileID: 2100000, guid: 1d48afc8702e98c42a37e0f93a774ba7, type: 2}

@@ -1,0 +1,252 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7e537df10116f45a3cb74022a075ed, type: 3}
+  m_Name: HouseLook
+  m_EditorClassIdentifier: Assembly-CSharp::SixtyFun.Cats.HouseLookData
+  rooms:
+  - room: 1
+    paper: {x: 0.15, y: 0.33, z: 0.4, w: 0.1}
+    dado: {x: 0.8, y: 0.9, z: 1.05, w: 0.7}
+    floor: {x: 1.25, y: 1.05, z: 0.88, w: 0.85}
+    tornLo: {r: 0.2901961, g: 0.1882353, b: 0.28235295, a: 1}
+    tornHi: {r: 0.5647059, g: 0.39215687, b: 0.4862745, a: 1}
+    boardLo: {r: 0.36078432, g: 0.26666668, b: 0.21960784, a: 1}
+    boardHi: {r: 0.68235296, g: 0.53333336, b: 0.40392157, a: 1}
+    rawLo: {r: 0.3529412, g: 0.38431373, b: 0.4862745, a: 1}
+    rawHi: {r: 0.5411765, g: 0.5568628, b: 0.6117647, a: 1}
+    dustLo: {r: 0.42352942, g: 0.4, b: 0.44705883, a: 1}
+    dustHi: {r: 0.627451, g: 0.59607846, b: 0.5803922, a: 1}
+    under: {fileID: 2800000, guid: c57c9163c17df3f4da0100f2471c0c24, type: 3}
+    underSide: {fileID: 2800000, guid: 53dc56c42baed36428376c862a76ff97, type: 3}
+    raw: {fileID: 2800000, guid: a94769b87f2f14a47ad9fa9f22905795, type: 3}
+    underFloor: {fileID: 2800000, guid: 56352a75eb7141b42a545bbc2cb9e245, type: 3}
+    rawFloor: {fileID: 2800000, guid: 0ae77cde719b6dc43aa5206c20d325b7, type: 3}
+    rawSide: {fileID: 0}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 4, y: 3.05, z: 4, w: 3.05}
+    fresh: {fileID: 2800000, guid: a90b64d3978f90040bf6539b0705c442, type: 3}
+  - room: 8
+    paper: {x: 0.29, y: 0.18, z: 0.2, w: 0.5}
+    dado: {x: 0.34, y: 0.3, z: 0.32, w: 0.6}
+    floor: {x: 1.25, y: 1.05, z: 0.88, w: 0.85}
+    tornLo: {r: 0.11764706, g: 0.24313726, b: 0.20392157, a: 1}
+    tornHi: {r: 0.28235295, g: 0.44705883, b: 0.3764706, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.20392157, g: 0.3137255, b: 0.30588236, a: 1}
+    rawHi: {r: 0.34509805, g: 0.47058824, b: 0.4627451, a: 1}
+    dustLo: {r: 0.32941177, g: 0.30588236, b: 0.34509805, a: 1}
+    dustHi: {r: 0.5019608, g: 0.47058824, b: 0.45490196, a: 1}
+    under: {fileID: 2800000, guid: 780eb1999eac8d947ad89b9f910ce7ee, type: 3}
+    underSide: {fileID: 2800000, guid: c131a5a7a51f55446ab865f1bb57f383, type: 3}
+    raw: {fileID: 2800000, guid: e612a252ef26a7047acbc8eb53c4bfc2, type: 3}
+    underFloor: {fileID: 2800000, guid: 0422d340f0e0f3c4d8f606b18727541e, type: 3}
+    rawFloor: {fileID: 2800000, guid: 8f7a15caa0cdc3846b279a9df4cec971, type: 3}
+    rawSide: {fileID: 2800000, guid: 2b55335ee68992f44b0be80dfdbc76a1, type: 3}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 7, y: 3.05, z: 6.5, w: 4.9}
+    fresh: {fileID: 2800000, guid: ef9e2e98803b87140bfb7d4598b35c93, type: 3}
+  - room: 2
+    paper: {x: 0.19, y: 0.225, z: 0.215, w: 0.8}
+    dado: {x: 0.26, y: 0.27, z: 0.28, w: 0.6}
+    floor: {x: 0.33, y: 0.35, z: 0.39, w: 0.8}
+    tornLo: {r: 0.36862746, g: 0.2901961, b: 0.14901961, a: 1}
+    tornHi: {r: 0.54901963, g: 0.47058824, b: 0.26666668, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.23529412, g: 0.2901961, b: 0.22745098, a: 1}
+    rawHi: {r: 0.39215687, g: 0.45490196, b: 0.36078432, a: 1}
+    dustLo: {r: 0.30588236, g: 0.29803923, b: 0.32941177, a: 1}
+    dustHi: {r: 0.4627451, g: 0.43137255, b: 0.41568628, a: 1}
+    under: {fileID: 2800000, guid: 25604cb27dfea9646b54a0cb28531b19, type: 3}
+    underSide: {fileID: 2800000, guid: 42cf2d06567d0144ca0d79694930c3bf, type: 3}
+    raw: {fileID: 2800000, guid: 74dd635f1e1d3084c9ec4df2d6f519c6, type: 3}
+    underFloor: {fileID: 2800000, guid: aeb6b542b2a539f4e8bc8b53f04902db, type: 3}
+    rawFloor: {fileID: 2800000, guid: 62e01f0b5154dcf48ba3cd59decb50d9, type: 3}
+    rawSide: {fileID: 2800000, guid: 4d2201078d8b4ef4f98c699a060efca9, type: 3}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 7, y: 3.05, z: 6.5, w: 4.9}
+    fresh: {fileID: 2800000, guid: 18294a166d75d3649aa00a991f788782, type: 3}
+  - room: 3
+    paper: {x: 0.3, y: 0.21, z: 0.26, w: 0.8}
+    dado: {x: 0.34, y: 0.29, z: 0.32, w: 0.6}
+    floor: {x: 0.36, y: 0.32, z: 0.42, w: 0.7}
+    tornLo: {r: 0.14117648, g: 0.18039216, b: 0.3372549, a: 1}
+    tornHi: {r: 0.3372549, g: 0.4, b: 0.5803922, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.23529412, g: 0.28235295, b: 0.43137255, a: 1}
+    rawHi: {r: 0.3764706, g: 0.43137255, b: 0.5803922, a: 1}
+    dustLo: {r: 0.32941177, g: 0.30588236, b: 0.36078432, a: 1}
+    dustHi: {r: 0.5019608, g: 0.4627451, b: 0.47843137, a: 1}
+    under: {fileID: 2800000, guid: 4d03175fe0993f94d80be5519f5f3c3f, type: 3}
+    underSide: {fileID: 2800000, guid: dff8046d40ea1384283c50cb01a6f927, type: 3}
+    raw: {fileID: 2800000, guid: 5f6113c1607f8844c9b2f29943ba5f2a, type: 3}
+    underFloor: {fileID: 2800000, guid: 30075b0d9afae8c4d85e3a67dac54f4c, type: 3}
+    rawFloor: {fileID: 2800000, guid: 2b25f546a5d72294d81a99b9137ba0e2, type: 3}
+    rawSide: {fileID: 2800000, guid: 612444dd6200ef5409044b087e297bf6, type: 3}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 5, y: 3.05, z: 4.5, w: 4}
+    fresh: {fileID: 2800000, guid: 1524660bb4cd7a242b316c3a6479ba4f, type: 3}
+  - room: 7
+    paper: {x: 0.23, y: 0.25, z: 0.3, w: 0.8}
+    dado: {x: 0.26, y: 0.25, z: 0.26, w: 0.6}
+    floor: {x: 0.8, y: 0.81, z: 0.9, w: 0.72}
+    tornLo: {r: 0.39215687, g: 0.23529412, b: 0.19607843, a: 1}
+    tornHi: {r: 0.5803922, g: 0.39215687, b: 0.30588236, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.24313726, g: 0.21960784, b: 0.3529412, a: 1}
+    rawHi: {r: 0.3882353, g: 0.3529412, b: 0.4862745, a: 1}
+    dustLo: {r: 0.36078432, g: 0.34117648, b: 0.40784314, a: 1}
+    dustHi: {r: 0.5176471, g: 0.4862745, b: 0.5176471, a: 1}
+    under: {fileID: 2800000, guid: d4286665c2babd542ae0f91ac50dd757, type: 3}
+    underSide: {fileID: 2800000, guid: e3c52f2360ced65459d3a25fa6c14432, type: 3}
+    raw: {fileID: 2800000, guid: 51aa94e55bd642546990dd41a8a1ac9d, type: 3}
+    underFloor: {fileID: 2800000, guid: ac9f40461b0fa404d926eac2d5a1bec5, type: 3}
+    rawFloor: {fileID: 2800000, guid: 1dbe6fda91562e843b67a88a71e6f089, type: 3}
+    rawSide: {fileID: 2800000, guid: f6db38253ce5402409366c5908956f78, type: 3}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 5, y: 3.05, z: 4.5, w: 4}
+    fresh: {fileID: 2800000, guid: bb0bd4e4e7ea086408888c5a9352b8e2, type: 3}
+  - room: 6
+    paper: {x: 0.95, y: 0.95, z: 0.95, w: 0.9}
+    dado: {x: 0.7, y: 0.7, z: 0.7, w: 0.7}
+    floor: {x: 1.25, y: 1.05, z: 0.88, w: 0.85}
+    tornLo: {r: 0.34509805, g: 0.28235295, b: 0.1882353, a: 1}
+    tornHi: {r: 0.54901963, g: 0.47058824, b: 0.3137255, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.26666668, g: 0.2901961, b: 0.21960784, a: 1}
+    rawHi: {r: 0.42352942, g: 0.4392157, b: 0.34509805, a: 1}
+    dustLo: {r: 0.32941177, g: 0.30588236, b: 0.3137255, a: 1}
+    dustHi: {r: 0.5019608, g: 0.47058824, b: 0.42352942, a: 1}
+    under: {fileID: 2800000, guid: cd204daa8e8255648b1c5c4fb745c6e3, type: 3}
+    underSide: {fileID: 2800000, guid: 89f23401e45f610439e91af2e029c2d3, type: 3}
+    raw: {fileID: 2800000, guid: 0bae3ca5ec8a77d4cb5a40afd2f6c3e0, type: 3}
+    underFloor: {fileID: 2800000, guid: 8e49b1f35d26b974b9af150abd1b593f, type: 3}
+    rawFloor: {fileID: 2800000, guid: e7fcb6c0f7288e6458c6d9f295d16734, type: 3}
+    rawSide: {fileID: 2800000, guid: 96733406f0dfd874aa8b3e249e3e9a12, type: 3}
+    rawPanelling: 0
+    spread: 0
+    sheet: {x: 5, y: 3.05, z: 4.5, w: 4}
+    fresh: {fileID: 2800000, guid: 89a6d6d368b891945a2ec4670a5b3cc4, type: 3}
+  - room: 0
+    paper: {x: 0.5, y: 0.52, z: 0.5, w: 0.8}
+    dado: {x: 0.8, y: 0.85, z: 0.95, w: 0.45}
+    floor: {x: 1.25, y: 1.05, z: 0.88, w: 0.85}
+    tornLo: {r: 0.36862746, g: 0.22745098, b: 0.20392157, a: 1}
+    tornHi: {r: 0.6117647, g: 0.41568628, b: 0.34509805, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.3764706, g: 0.2901961, b: 0.29803923, a: 1}
+    rawHi: {r: 0.5411765, g: 0.44705883, b: 0.43137255, a: 1}
+    dustLo: {r: 0.36862746, g: 0.3372549, b: 0.36078432, a: 1}
+    dustHi: {r: 0.54901963, g: 0.50980395, b: 0.4862745, a: 1}
+    under: {fileID: 2800000, guid: e06fb2a1a3834cc46a438d87bfd56fbb, type: 3}
+    underSide: {fileID: 0}
+    raw: {fileID: 2800000, guid: 3a6932cd19225f3409c156f9785954c1, type: 3}
+    underFloor: {fileID: 2800000, guid: 81a1a567b05d91d4ba99212567f87c63, type: 3}
+    rawFloor: {fileID: 2800000, guid: 2b560df739fe05e4c823769240b51f27, type: 3}
+    rawSide: {fileID: 0}
+    rawPanelling: 1
+    spread: 0
+    sheet: {x: 10, y: 3.05, z: 10, w: 1.95}
+    fresh: {fileID: 2800000, guid: ced836c13f1047b49957df0d70ba42dd, type: 3}
+  - room: 9
+    paper: {x: 0.28, y: 0.28, z: 0.3, w: 0.5}
+    dado: {x: 0.27, y: 0.28, z: 0.3, w: 0.6}
+    floor: {x: 0.45, y: 0.4, z: 0.35, w: 0.4}
+    tornLo: {r: 0.11764706, g: 0.24313726, b: 0.3137255, a: 1}
+    tornHi: {r: 0.29803923, g: 0.45490196, b: 0.53333336, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.19607843, g: 0.30588236, b: 0.36078432, a: 1}
+    rawHi: {r: 0.34509805, g: 0.47058824, b: 0.5176471, a: 1}
+    dustLo: {r: 0.29803923, g: 0.2901961, b: 0.3137255, a: 1}
+    dustHi: {r: 0.44705883, g: 0.42352942, b: 0.41568628, a: 1}
+    under: {fileID: 2800000, guid: 1f401deb9c55b5241b2b51a6e3c062a6, type: 3}
+    underSide: {fileID: 0}
+    raw: {fileID: 2800000, guid: 65f195b1b62addc4c886e2013e5386bc, type: 3}
+    underFloor: {fileID: 2800000, guid: 0b26e9ffbbc22bb42888135babb38df4, type: 3}
+    rawFloor: {fileID: 2800000, guid: 16662515073cb8f468402d2ffbbfbd5c, type: 3}
+    rawSide: {fileID: 0}
+    rawPanelling: 1
+    spread: 1
+    sheet: {x: 10, y: 3.05, z: 4.5, w: 4}
+    fresh: {fileID: 2800000, guid: 7ce517444b5d67a4b9329dd7c9abf75e, type: 3}
+  - room: 4
+    paper: {x: 0.26, y: 0.29, z: 0.27, w: 0.8}
+    dado: {x: 0.26, y: 0.29, z: 0.27, w: 0.8}
+    floor: {x: 0.45, y: 0.4, z: 0.35, w: 0.4}
+    tornLo: {r: 0.38431373, g: 0.21176471, b: 0.14901961, a: 1}
+    tornHi: {r: 0.5803922, g: 0.38431373, b: 0.29803923, a: 1}
+    boardLo: {r: 0.30588236, g: 0.22745098, b: 0.20392157, a: 1}
+    boardHi: {r: 0.5882353, g: 0.4627451, b: 0.3764706, a: 1}
+    rawLo: {r: 0.23529412, g: 0.3372549, b: 0.30588236, a: 1}
+    rawHi: {r: 0.39215687, g: 0.50980395, b: 0.47843137, a: 1}
+    dustLo: {r: 0.29803923, g: 0.2901961, b: 0.3137255, a: 1}
+    dustHi: {r: 0.44705883, g: 0.42352942, b: 0.41568628, a: 1}
+    under: {fileID: 2800000, guid: e61196a40dd06224cb9942a13837bee4, type: 3}
+    underSide: {fileID: 0}
+    raw: {fileID: 2800000, guid: 140910932a091f745861e1110764a427, type: 3}
+    underFloor: {fileID: 2800000, guid: 15e2b270b0e7c334bad7ed57037e2abb, type: 3}
+    rawFloor: {fileID: 2800000, guid: 249053e83ce6e4c4ca1a41577717f4c3, type: 3}
+    rawSide: {fileID: 0}
+    rawPanelling: 1
+    spread: 1
+    sheet: {x: 10, y: 3.05, z: 4.5, w: 4}
+    fresh: {fileID: 0}
+  sunAngles: {x: 30, y: 212, z: 0}
+  sunColor: {r: 0.5254902, g: 0.6509804, b: 0.9411765, a: 1}
+  sunPower: 0.8
+  sky: {r: 0.5568628, g: 0.63529414, b: 0.8156863, a: 1}
+  side: {r: 0.49803922, g: 0.5568628, b: 0.7294118, a: 1}
+  ground: {r: 0.47843137, g: 0.45490196, b: 0.6039216, a: 1}
+  window: {r: 1.05, g: 1.05, b: 1.12, a: 1}
+  backdrop: {fileID: 2800000, guid: f2bca4c9f14907b47a4b93a7fd5a0ece, type: 3}
+  lamp: {r: 1, g: 0.827451, b: 0.627451, a: 1}
+  glow: 0.3
+  glowNoLamp: 0.75
+  ginger: {r: 1.3, g: 1.16, b: 1.1, a: 1}
+  bordo: {r: 0.37, g: 0.345, b: 0.41, a: 1}
+  painter: {r: 1.1, g: 1.08, b: 1.12, a: 1}
+  rim: {r: 0.8392157, g: 0.9019608, b: 1, a: 1}
+  rimPower: 1.8
+  heroLift: 0.5
+  painterRim: 1.7
+  props: {x: 0.9, y: 0.9, z: 0.94, w: 0.88}
+  line: {x: 0.5, y: 1, z: 6, w: 0.36}
+  calm: 0
+  sheet: {x: 0.34, y: 0.35, z: 0.41, w: 1}
+  linen: {x: 0.26, y: 0.32, z: 0.42, w: 1}
+  tablecloth: {x: 0.42, y: 0.42, z: 0.46, w: 1}
+  draught: 0.12
+  exposure: 0.3
+  contrast: 10
+  saturation: 10
+  bloom: 0.5
+  vignette: 0.17
+  nightSky: {r: 0.7058824, g: 0.7921569, b: 1, a: 1}
+  nightSide: {r: 0.4627451, g: 0.5647059, b: 0.83137256, a: 1}
+  nightGround: {r: 0.47058824, g: 0.53333336, b: 0.76862746, a: 1}
+  nightSun: {r: 0.6156863, g: 0.72156864, b: 1, a: 1}
+  nightSunPower: 2.2
+  nightFill: 0.55
+  nightExposure: 0.7
+  nightRim: 3.5
+  nightHeroLift: 1.7

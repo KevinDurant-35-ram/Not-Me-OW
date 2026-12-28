@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b351846752691428d9eec8c1f97c74, type: 3}
+  m_Name: CatsConfig
+  m_EditorClassIdentifier: Assembly-CSharp::SixtyFun.Cats.CatsConfig
+  runSpeed: 5.1
+  accel: 27
+  airAccel: 13
+  driftAccel: 12
+  jumpHeight: 1.25
+  gravity: 22
+  zoomMultiplier: 1.25
+  zoomSeconds: 2.5
+  clawSwath: 0.165
+  standingScratchSpeed: 2.6
+  wallScratchMultiplier: 0.85
+  soloScratchMultiplier: 1.5
+  floorScratchMultiplier: 0.6
+  zoomClaws: 2.2
+  clawReach: 0.9
+  useEarly: 0.25
+  useWider: 0.18
+  rescueSeconds: 1.5
+  meowCooldown: 1.1
+  dirtyPawSeconds: 5
+  lootMaxSeconds: 12
+  throwRange: 9
+  walkSpeed: 4
+  chaseSpeed: 4.9
+  angerSpeedBonus: 0.5
+  carrySpeed: 4.2
+  darkSpeed: 2.1
+  grabRange: 1.05
+  grabHitRange: 1.35
+  grabWindup: 0.45
+  clawsStuckReach: 1.7
+  reachUpSeconds: 1.1
+  reachHeight: 1.5
+  sprayRange: 4.6
+  sprayCooldown: 4
+  hummingSight: 3
+  secondWind: 1.8
+  secondWindSeconds: 6
+  admireEvery: 2
+  admireSeconds: 1.3
+  maxChaseSeconds: 9.5
+  maxCarrySeconds: 3
+  sightRange: 9
+  sightAngle: 125
+  darkSightRange: 1.8
+  detectSeconds: 0.25
+  loseSightSeconds: 2.4
+  hearScratch: 6
+  hearKnock: 9
+  hearMeow: 9.5
+  hearDoor: 20
+  wallMuffle: 0.65
+  falseAlarmCalm: 3.5
+  blameRadius: 4.5
+  guiltSeconds: 5
+  glueSeconds: 2.6
+  slipSeconds: 2.2
+  bucketSeconds: 3.8
+  bonkSeconds: 2.1
+  gagImmunity: 8
+  grudgePerMetre: 0.03
+  glanceEvery: 7
+  hurlCooldown: 6
+  hurlSpeed: 9
+  diveCooldown: 8
+  startCleanZones: 5
+  blackoutSeconds: 14
+  pranksPerShift: 3
+  blameNearest: 1
+  zoomies: 1
+  dirtyPaws: 1
+  rollerTheft: 1
+  chains: 0
+  mischief: 1
+  rageClaws: 3
+  rageSeconds: 5
+  rageReach: 0.25
+  rageGlueSeconds: 6
+  rageBucketSeconds: 6
+  freshHoleMetres: 3
+  freshHoleSeconds: 8
+  fooledDeaf: 1.5
+  loafMetres: 1.35
+  loafCleanSeconds: 3
+  loafSeconds: 6
+  bellRun: 5.4
+  bellAt: {x: -8.2, y: 0, z: -2.38}
+  pinkSeconds: 6
+  pinkRuin: 2.2
+  breakSeconds: 8
+  mischiefWork: 1.3
+  big: 1
+  bigFrom: 3
+  phoneSeconds: 9
+  fanSeconds: 10
+  ladderSpeed: 1.3
+  ladderWait: 9
+  ladderEvery: 24
+  ladderFirst: 12
+  ladderStep: 0.86
+  fanAt: {x: -4.25, y: 0.002, z: 0.75}
+  stackAt: {x: -5.6, y: 0.002, z: 1.55}
+  ladderFrom: {x: 7.3, y: 0.002, z: -1.4}
+  ladderTo: {x: -3.4, y: 0.002, z: -1.4}
+  micro: 1
+  microFrom: 00000000000000000000000001000000010000000100000001000000020000000200000002000000030000000300000003000000
+  microThreads: 5
+  microChain: 9
+  microForget: 22
+  microHeal: 15
+  microRage: 3.5
+  microAdmire: 2
+  riderSeconds: 6
+  riderHeight: 0.42
+  photoEvery: 40
+  microFar: 13
+  microWork: 1.25
+  teaAt: {x: 4, y: 0.002, z: 3.3}
+  radioAt: {x: -3.6, y: 0.002, z: 2.9}
+  cartonAt: {x: 6.2, y: 0.002, z: 0.6}
+  wrapAt: {x: -0.4, y: 0.002, z: 1}
+  ropeAt: {x: 330, y: -40}
+  revenge: 1
+  revengeFrom: 2
+  filmAt: {x: 4.4, y: 3.052, z: -2.4}
+  revengeFar: 12
+  stareSeconds: 2.6
+  stareMetres: 9
+  filmAlone: 3
+  filmFriend: 1.5
+  filmLasts: 8
+  sockSeconds: 5
+  trailSteps: 12
+  elasticAt:
+  - {x: 0.8, y: 3.5, z: 0.58, w: 180}
+  - {x: -0.5, y: 0.62, z: -2.3, w: 0}
+  story: 1
+  storyTalk: {x: 15, y: 24}
+  angerMusic: 1
+  angerHunt:
+  - 0
+  - 0.25
+  - 0.45
+  - 0.65
+  shiftLesson: 1
+  lessonAttic: 1
+  house: 1
+  houseSeconds:
+  - 90
+  - 90
+  - 90
+  - 90
+  - 120
+  - 90
+  houseFirst: 0.7
+  houseBell: 30
+  houseLate: 150
+  housePace:
+  - 0.78
+  - 1
+  - 0.93
+  - 0.76
+  - 0.76
+  houseSlow: 0.6
+  houseSight: 3.5
+  houseErrand: 10
+  houseAt: {x: 2.85, y: 3.052, z: 2.85}
+  houseYaw: 0
+  houseReach: 1.15
+  houseHeard: 4.5
+  houseThings:
+  - {x: -6.7, y: 0.002, z: 1.7}
+  - {x: 0, y: 0, z: 0}
+  - {x: 0, y: 0, z: 0}
+  - {x: 4.6, y: 0.002, z: 1.9}
+  - {x: -1.5, y: 0.002, z: 1.9}

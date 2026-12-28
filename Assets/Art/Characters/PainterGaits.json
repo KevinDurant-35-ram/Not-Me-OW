@@ -1,0 +1,103 @@
+{
+ "gaits": [
+  {
+   "clip": "Walk",
+   "speed": 1.4871,
+   "stride": 0.7931,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Stomp",
+   "speed": 4.8,
+   "stride": 1.6,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Run",
+   "speed": 5.8025,
+   "stride": 1.7407,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Carry",
+   "speed": 4.3594,
+   "stride": 1.4531,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Fumble",
+   "speed": 2.0909,
+   "stride": 0.7667,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "BucketWalk",
+   "speed": 1.6786,
+   "stride": 0.7833,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "WalkTool",
+   "speed": 1.4871,
+   "stride": 0.7931,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Hurry",
+   "speed": 4.2656,
+   "stride": 1.4219,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "HurryTool",
+   "speed": 4.2656,
+   "stride": 1.4219,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "Shuffle",
+   "speed": 0.4032,
+   "stride": 0.1613,
+   "land": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "clip": "CarryArm",
+   "speed": 4.3594,
+   "stride": 1.4531,
+   "land": [
+    0.0,
+    0.5
+   ]
+  }
+ ]
+}
